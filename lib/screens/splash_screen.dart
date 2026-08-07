@@ -69,7 +69,7 @@ class _SplashScreenState extends State<SplashScreen> {
                       ],
                     ),
                     child: Image.asset(
-                      'assets/qr.png',
+                      'lib/assets/qr.png',
                       fit: BoxFit.contain,
                     ),
                   ),

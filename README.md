@@ -1,9 +1,7 @@
 # QR Code Generator App
-
 A polished Flutter app for creating QR codes from text or URLs, then saving or sharing the generated image in one tap.
 
 ## Features
-
 - Generate QR codes from any plain text or URL.
 - Live preview with a responsive two-panel layout on larger screens.
 - Save QR codes as PNG images.
@@ -11,7 +9,6 @@ A polished Flutter app for creating QR codes from text or URLs, then saving or s
 - Creative UI with gradients, cards, and mobile/desktop-friendly spacing.
 
 ## Tech Stack
-
 - Flutter
 - qr_flutter
 - share_plus
